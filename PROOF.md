@@ -1,6 +1,8 @@
 # Choosing the missing corner in the transversal game
 
-Amos Ductan · 29 December 2026 · The hand proof. The Lean version is in `TwoCorners/`; see `README.md`.
+Directed by Amos Ductan. The proof was developed by OpenAI Codex, with an improvement suggested and reviewed by Claude, and machine-checked in Lean 4. The mathematics is AI-generated and has not had human peer review.
+
+29 December 2026 · [Five-page paper (PDF)](transversal-game.pdf) · [Lean proof](TwoCorners/) · [Reproduction instructions](README.md)
 
 **On a 10 × 10 board, X can lose any 18,121 winning patterns (0.499% of all patterns) and still win by X’s twelfth move.** O can keep every winning pattern. An earlier, simpler argument guarantees 1,409 (0.039%); it is in `Deletion/`. Both are checked in Lean.
 

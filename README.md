@@ -2,15 +2,13 @@
 
 X still wins, and by the same deadline, after many winning patterns are deleted.
 
-Amos Ductan, 2026-12-29. Lean files, programs and outputs: MIT (`LICENSE`). Text: CC BY 4.0. Details: `LICENSE-TEXT.md`.
+Directed by Amos Ductan. The proof was developed by OpenAI Codex, with an improvement suggested and reviewed by Claude, and machine-checked in Lean 4. The mathematics is AI-generated and has not had human peer review.
 
-**Status: posted while checking continues.** Both theorems below compile in Lean 4 and pass its kernel replay, and the statements were
-read against the game by a second AI system. No mathematician has reviewed this yet. If you find an error or earlier work, please open
-an issue and I'll correct or credit it.
+[Read the five-page paper (PDF)](transversal-game.pdf) · [Read the proof online](PROOF.md) · 29 December 2026
 
-The proofs were found and written by AI systems working at my direction. OpenAI Codex chose the problem and wrote the proofs and the
-Lean code. Anthropic's Claude suggested the idea behind the stronger bound (use the row X leaves open, and the alternative finishes)
-and reviewed the arguments. I directed the work and decide what to claim.
+**Checking continues.** Both theorems below compile in Lean 4 and pass kernel replay. A separate AI review compared the formal statements with the rules of the game. Please [open an issue](https://github.com/amosductan/transversal-game-forbidden-patterns/issues) if you find an error or earlier work.
+
+The Lean files, programs and outputs are available under the [MIT license](LICENSE). The text, including the paper, is available under [CC BY 4.0](LICENSE-TEXT.md).
 
 ## Question
 Two players, X first, take turns claiming empty cells of an n x n board. A player wins on owning all n cells of a transversal: one
