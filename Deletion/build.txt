@@ -1,0 +1,204 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+Guan ac539582f5a07056076ae4138ed5c093c5b5cd07 verified 10 source hashes
+Guan bbcad601dd833ea92fb9cc58106a908d1ee181ffd3f709a066a8a69230ffeeb6
+Guan.lean:497:6: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+Guan.lean:524:10: warning: `Finset.card_univ_diff` has been deprecated: Use `Finset.card_univ_sdiff` instead
+
+Hint: Replace the deprecated name:
+  F̵i̵n̵s̵e̵t̵.̵c̵a̵r̵d̵_̵u̵n̵i̵v̵_̵d̵i̵f̵f̵c̲a̲r̲d̲_̲u̲n̲i̲v̲_̲s̲d̲i̲f̲f̲
+Guan.lean:855:2: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+Guan.lean:878:2: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+Guan.lean:1501:6: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+Guan.lean:1574:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+Guan.lean:1696:2: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+Guan.lean:1889:8: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+Guan.lean:1893:12: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Guan.lean:1896:12: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Guan.lean:1909:12: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Guan.lean:1909:24: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Guan.lean:1911:12: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Guan.lean:1911:24: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Guan.lean:1913:12: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Guan.lean:1913:24: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Guan.lean:1915:12: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Guan.lean:1915:24: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Guan.lean:1947:6: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+Guan.lean:2035:8: warning: Unused tactic linter: `exact hcol _ _ hrs (congrArg Prod.snd h)` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Guan.lean:2036:8: warning: Unused tactic linter: `exact hcol _ _ hr (congrArg Prod.snd h).symm` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Guan.lean:2037:8: warning: Unused tactic linter: `exact hcol _ _ hs (congrArg Prod.snd h).symm` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Guan.lean:2420:6: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+Guan.lean:2424:8: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+Guan.lean:2691:8: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+Guan.lean:2697:6: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+Guan.lean:2939:8: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+Guan.lean:2945:6: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+
+Guan compiled, warnings: 28
+Balls 3ddc7698cb968a07524e5ec79ccf3363e5babb4ce9407ef52ac313c551e26228
+
+Balls compiled, warnings: 0
+Play fe25959fba015feaad326b632b4f5386d63c75b25c08b9c1011f70988f265063
+
+Play compiled, warnings: 0
+Opening 24b5ddfa39caaadf7929dae9bec3c201bdafe38222268743be2dfb587dd31c0e
+
+Opening compiled, warnings: 0
+Result 9b329d7286f92ede07b4e6bd445fb5eeb678186b71a71672c7816fdb5947e83e
+'Transversal.cornerWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Deletion.excluded_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Deletion.unrestricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Deletion.chooseColumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Deletion.unionBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Deletion.arbitraryDeletions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Deletion.shared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Deletion.ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Result compiled, warnings: 0
+Cluster 431c8ce9ce03726931493a851b0f244647e02fbc0e3ffb4849580f85819c8447
+'Deletion.clustered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Deletion.tenCluster' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Cluster compiled, warnings: 0
+'Transversal.cornerWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Deletion.excluded_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Deletion.unrestricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Deletion.chooseColumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Deletion.unionBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Deletion.arbitraryDeletions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Deletion.shared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Deletion.ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Deletion.clustered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Deletion.tenCluster' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Guan
+Guan replay complete
+replaying Balls
+Balls replay complete
+replaying Play
+Play replay complete
+replaying Opening
+Opening replay complete
+replaying Result
+Result replay complete
+replaying Cluster
+Cluster replay complete

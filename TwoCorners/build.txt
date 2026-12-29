@@ -1,0 +1,37 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release) Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842 Guan ac539582f5a07056076ae4138ed5c093c5b5cd07 job cap 4294967296
+Balls 3ddc7698cb968a07524e5ec79ccf3363e5babb4ce9407ef52ac313c551e26228
+Play fe25959fba015feaad326b632b4f5386d63c75b25c08b9c1011f70988f265063
+Opening 24b5ddfa39caaadf7929dae9bec3c201bdafe38222268743be2dfb587dd31c0e
+Corners b677eeeb786b854b68d8ac2d6cfe95f82a0917ad423f733bf49270e683de6995
+Threats b8fe4893d14edc9c8525ea9684090a768fb030f62c555611a5dc0892d70e0b63
+Budget dfa7458096a2a91b643e94806e95737da91f80901e07ce113412251a1ae98bc8
+Charge d61f7a494dd29fa4c8c9f14d543327850fd05fbd828d08d6cda2057f873388aa
+Finish 88bc5621aa04d48953d6bef1a34ae73e94c33155655c620ae530530d87de78eb
+Victory aee0b0ef0f1b1a55fb79389599ed1b97b534cc79331949a159b26f9e4b90405f
+Guan bbcad601dd833ea92fb9cc58106a908d1ee181ffd3f709a066a8a69230ffeeb6
+Guan compiled, warnings: 28
+TwoCornerProof b34f58f61318a208239b88232c4eab1d158eab2cd8e3ec459220f4e7d4133f47
+'Corners.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corners.blocked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corners.play' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corners.unsafeBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corners.surviving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corners.failed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corners.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corners.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corners.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corners.opening' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corners.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corners.unrestrictedO' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corners.gBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corners.gEstimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corners.ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corners.tenShared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corners.tenFamilies' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwoCornerProof compiled, warnings: 0
+17 axiom reports verified
+replaying Guan
+Guan replay complete
+replaying TwoCornerProof
+TwoCornerProof replay complete
+Peak job memory MiB 2620.11
